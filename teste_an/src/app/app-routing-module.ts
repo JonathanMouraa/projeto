@@ -3,13 +3,16 @@ import { RouterModule, Routes } from '@angular/router';
 
 const routes: Routes = [
   {
-    path: 'livros',
+  path: 'livros',
     loadChildren: () => import('./livros/livros-module').then(m => m.LivrosModule)
   },
+
    {
     path: 'contador',
     loadChildren: () => import('./contador/contador-module').then(n => n.ContadorModule)
-  }
+  },
+
+  
 ];
 
 @NgModule({
